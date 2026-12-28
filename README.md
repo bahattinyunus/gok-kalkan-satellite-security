@@ -11,6 +11,9 @@
 
 # 🛰️ TEKNOFEST GÜVENLİ UYDU SİSTEMLERİ 🛡️
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### **[ PROJECT: GÖK KALKAN V1 ]**
 
 **Classification:** `TOP SECRET // NOFORN`
